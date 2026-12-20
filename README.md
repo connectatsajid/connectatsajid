@@ -137,8 +137,8 @@ My course notes and study material, continuously updated: **[wiki.sajidmahmood.c
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=abuturabofficial&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2EE6A6&icon_color=60A5FA" alt="GitHub stats" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=abuturabofficial&theme=tokyonight&hide_border=true&background=0b0f17&ring=2EE6A6&fire=2EE6A6&currStreakLabel=60A5FA" alt="Streak" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=connectatsajid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2EE6A6&icon_color=60A5FA" alt="GitHub stats" />
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=connectatsajid&theme=tokyonight&hide_border=true&background=0b0f17&ring=2EE6A6&fire=2EE6A6&currStreakLabel=60A5FA" alt="Streak" />
 
 <img width="840" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abuturabofficial&layout=compact&card_width=840&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2EE6A6" alt="Top languages" />
 
