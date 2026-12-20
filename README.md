@@ -11,15 +11,15 @@
 [![Website](https://img.shields.io/badge/Blog-sajidmahmood.com-2EE6A6?style=for-the-badge&logo=hugo&logoColor=white&labelColor=0b0f17)](https://sajidmahmood.com)
 [![Wiki](https://img.shields.io/badge/Gray_Matter_Wiki-wiki.sajidmahmood.com-60A5FA?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0b0f17)](https://wiki.sajidmahmood.com)
 [![Coursera](https://img.shields.io/badge/Coursera-abuturabofficial-0056D2?style=for-the-badge&logo=coursera&logoColor=white&labelColor=0b0f17)](https://www.coursera.org/learner/abuturabofficial)
-[![Credly](https://img.shields.io/badge/Credly-abuturabofficial-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0b0f17)](https://www.credly.com/users/abuturabofficial)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-abuturabofficial-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0b0f17)](https://tryhackme.com/p/abuturabofficial)
-[![Khan Academy](https://img.shields.io/badge/Khan_Academy-abuturabofficial-14BF96?style=for-the-badge&logo=khanacademy&logoColor=white&labelColor=0b0f17)](https://www.khanacademy.org/profile/abuturabofficial/)
+[![Credly](https://img.shields.io/badge/Credly-connectatsajid-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0b0f17)](https://www.credly.com/users/connectatsajid)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-connectatsajid-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0b0f17)](https://tryhackme.com/p/connectatsajid)
+[![Khan Academy](https://img.shields.io/badge/Khan_Academy-connectatsajid-14BF96?style=for-the-badge&logo=khanacademy&logoColor=white&labelColor=0b0f17)](https://www.khanacademy.org/profile/connectatsajid/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abuturabofficial-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abuturabofficial)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connectatsajid-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/connectatsajid)
 [![Mastodon](https://img.shields.io/badge/Mastodon-@abuturab-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@abuturab)
-[![X](https://img.shields.io/badge/X-@abuturabofcl-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/abuturabofcl)
-[![Facebook](https://img.shields.io/badge/Facebook-abuturabofcl-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/abuturabofcl)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@abuturab.bsky.social-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/abuturab.bsky.social)
+[![X](https://img.shields.io/badge/X-@connectatsajid-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/connectatsajid)
+[![Facebook](https://img.shields.io/badge/Facebook-connectatsajid-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/connectatsajid)
+[![Bluesky](https://img.shields.io/badge/Bluesky-@connectatsajid.bsky.social-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/connectatsajid.bsky.social)
 [![RSS](https://img.shields.io/badge/RSS-Subscribe-F26522?style=flat-square&logo=rss&logoColor=white)](https://sajidmahmood.com/index.xml)
 
 </div>
