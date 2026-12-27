@@ -84,7 +84,7 @@ $ cat principles.txt
 
 ## 🏅 Certifications
 
-> Individual course certificates and my notes for each: [sajidmahmood.com/my-certifications](https://sajidmahmood.com/my-certifications/) · [Notes Wiki](https://wiki.sajidmahmood.com)
+> Individual course certificates and my notes for each: [My Certifications](https://sajidmahmood.com/my-certifications/) · [Notes Wiki](https://wiki.sajidmahmood.com)
 
 <details open>
 <summary><b>🛡️ Cybersecurity & Networks</b></summary>
@@ -115,6 +115,7 @@ $ cat principles.txt
 <details open>
 <summary><b>🐍 Computer Science & Programming</b></summary>
 
+- **CS50’s Introduction to Programming with Python** (Harvard University)
 - **Python for Everybody Specialization** (University of Michigan)
 - **Google IT Automation with Python**: Introduction to Git and GitHub
 - **Computer Science Theory** (Khan Academy)
@@ -140,7 +141,7 @@ My course notes and study material, continuously updated: **[wiki.sajidmahmood.c
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=connectatsajid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2EE6A6&icon_color=60A5FA" alt="GitHub stats" />
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=connectatsajid&theme=tokyonight&hide_border=true&background=0b0f17&ring=2EE6A6&fire=2EE6A6&currStreakLabel=60A5FA" alt="Streak" />
 
-<img width="840" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abuturabofficial&layout=compact&card_width=840&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2EE6A6" alt="Top languages" />
+<img width="840" src="https://github-stats-extended.vercel.app/api/top-langs/?username=connectatsajid&layout=compact&card_width=840&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2EE6A6" alt="Top languages" />
 
 </div>
 
