@@ -70,6 +70,7 @@ $ cat principles.txt
 <!-- BLOG-POST-LIST:START -->
 | Date | Post |
 |------|------|
+| Dec 22, 2026 | [GNU Coreutils: stat, touch, cp and mv](https://sajidmahmood.com/gnu-core-utils-part2/) |
 | Jun 04, 2026 | [GNU Coreutils: ls, vdir, realpath](https://sajidmahmood.com/gnu-core-utils-part1/) |
 | May 05, 2026 | [Linux Directories Simplified](https://sajidmahmood.com/linux-directories/) |
 | May 04, 2026 | [Hugo Theme Stack: Make Avatar Image Respond With Light and Dark Theme](https://sajidmahmood.com/hugo-avatar-change-with-theme/) |
@@ -77,7 +78,6 @@ $ cat principles.txt
 | Apr 28, 2026 | [Arch Linux: How to Fix KVM Virtual Machine's Internet Not Working with the Firewall Enabled](https://sajidmahmood.com/fix-virt-manager-internet-issue/) |
 | Apr 23, 2026 | [Thunar File Manager: Open any Terminal via Open Terminal Here](https://sajidmahmood.com/thunar-open-terminal/) |
 | Apr 08, 2026 | [ImageMagick: A CLI Tool for Quick Image Manipulation](https://sajidmahmood.com/imagemagick-tips-and-tricks/) |
-| Feb 23, 2026 | [Fedora Workstation: Things to Do After Installation](https://sajidmahmood.com/fedora-post-installation-guide/) |
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [**All posts**](https://sajidmahmood.com/archives/) · 📡 [RSS](https://sajidmahmood.com/index.xml) · 🚩 [CTF feed](https://sajidmahmood.com/categories/ctf/index.xml)
